@@ -1,2 +1,5 @@
-## Create a Vector
+## Creating Vectors
+```
+// Create a vector
+
 ```
